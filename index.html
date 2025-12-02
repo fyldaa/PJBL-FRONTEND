@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bali Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Pariwisata Indonesia: Bali Edition</h1>
+  </header>
+
+  <nav>
+    <input type="text" id="searchInput" placeholder="Cari wisata di Bali..." />
+    <div class="category-buttons">
+      <button class="category-btn active" data-category="all">Semua</button>
+      <button class="category-btn" data-category="Pantai">Pantai</button>
+      <button class="category-btn" data-category="Gunung">Gunung</button>
+      <button class="category-btn" data-category="Budaya">Budaya</button>
+      <button class="category-btn" data-category="Sejarah">Sejarah</button>
+    </div>
+  </nav>
+
+  <main>
+  <h2>Daftar Tempat Wisata Bali</h2>
+  <div id="wisataContainer" class="wisata-container"></div>
+</main>
+
+  <section class="favorite-section">
+    <h2>Tempat Wisata Favorite Saya</h2>
+    <div id="favoriteContainer" class="wisata-container"></div>
+  </section>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <img id="modalImage" src="" alt="">
+      <h3 id="modalName"></h3>
+      <p id="modalLocation"></p>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Bali Edition | Info Pariwisata Indonesia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
